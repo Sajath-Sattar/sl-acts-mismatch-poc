@@ -1,0 +1,26 @@
+﻿pair_id,flag,predicted_type,reason
+e01,mismatch,obligation,"obligation SI={'duty': 0, 'permission': 0} EN={'duty': 0, 'permission': 1}"
+e02,match,,
+e03,match,,
+e04,match,,
+e05,match,,
+e06,match,,
+n01,mismatch,obligation,"obligation SI={'duty': 0, 'permission': 0} EN={'duty': 0, 'permission': 1}"
+n02,match,,
+n05,mismatch,obligation,"obligation SI={'duty': 1, 'permission': 0} EN={'duty': 0, 'permission': 0}"
+n06,match,,
+n12,match,,
+n13,match,,
+n14,match,,
+n15,match,,
+n16,match,,
+e02_m1,mismatch,number,"numbers SI=[3.0, 7.0, 47.0, 1956.0, 10000.0, 100000.0] EN=[3.0, 7.0, 47.0, 1956.0, 5000.0, 100000.0]"
+n05_m1,mismatch,number,"numbers SI=[1.0, 2.0, 3.0, 50000.0] EN=[1.0, 2.0, 3.0, 5000.0]; obligation SI={'duty': 1, 'permission': 0} EN={'duty': 0, 'permission': 0}"
+n14_m1,mismatch,number,"numbers SI=[30.0, 34.0, 2015.0] EN=[1.0, 34.0, 2015.0]"
+n12_m1,mismatch,obligation,"obligation SI={'duty': 2, 'permission': 0} EN={'duty': 1, 'permission': 1}"
+e06_m1,mismatch,obligation,"obligation SI={'duty': 1, 'permission': 0} EN={'duty': 0, 'permission': 1}"
+n06_m1,mismatch,obligation,"obligation SI={'duty': 0, 'permission': 1} EN={'duty': 1, 'permission': 0}"
+e05_m1,match,,
+n15_m1,match,,
+n13_m1,match,,
+n16_m1,match,,

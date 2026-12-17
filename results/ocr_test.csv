@@ -1,0 +1,8 @@
+﻿test,act,page,engine,cer,sinhala_share
+known answer,2015,2,tesseract,0.272,0.85
+known answer,2015,3,tesseract,0.145,0.9
+known answer,2015,4,tesseract,0.111,0.91
+known answer,2015,5,tesseract,0.297,0.92
+rescue,2006,2,tesseract,,0.9
+rescue,2006,3,tesseract,,0.9
+rescue,2006,4,tesseract,,0.9

@@ -1,0 +1,16 @@
+# Python environment and caches (rebuild with: python -m pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets: never commit API keys
+.env
+*.key
+
+# Editor / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Scratch files
+test.txt
