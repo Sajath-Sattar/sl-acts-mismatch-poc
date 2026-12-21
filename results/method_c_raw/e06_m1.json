@@ -1,0 +1,8 @@
+{
+  "decision": "mismatch",
+  "category": "obligation",
+  "sinhala_quote": "බලපැවැත්විය යුතු ය",
+  "english_quote": "may prevail",
+  "explanation": "The Sinhala version states that the Sinhala text mandatory must prevail ('බලපැවැත්විය යුතු ය'), whereas the English version uses the permissive 'may prevail'.",
+  "model_version": "gemini-3.8-flash"
+}

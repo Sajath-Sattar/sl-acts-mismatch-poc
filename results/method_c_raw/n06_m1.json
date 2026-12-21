@@ -1,0 +1,8 @@
+{
+  "decision": "mismatch",
+  "category": "obligation",
+  "sinhala_quote": "බලාත්මක විය හැකි ය",
+  "english_quote": "shall have effect",
+  "explanation": "The Sinhala text uses permissive phrasing indicating the section may have effect ('බලාත්මක විය හැකි ය'), whereas the English text uses mandatory language stating it 'shall have effect'.",
+  "model_version": "gemini-3.8-flash"
+}

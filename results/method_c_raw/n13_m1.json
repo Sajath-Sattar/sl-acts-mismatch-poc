@@ -1,0 +1,8 @@
+{
+  "decision": "mismatch",
+  "category": "term",
+  "sinhala_quote": "පින්තූර හෝ චිත්‍ර රේඛන",
+  "english_quote": "pictures",
+  "explanation": "The Sinhala text explicitly includes pictures or drawings/pictograms ('පින්තූර හෝ චිත්‍ර රේඛන'), whereas the English text only specifies 'pictures'.",
+  "model_version": "gemini-3.8-flash"
+}

@@ -1,0 +1,26 @@
+﻿pair_id,flag,predicted_type,quote_check,sinhala_quote,english_quote,explanation
+e01,match,,not needed,,,
+e02,match,,not needed,,,
+e03,match,,not needed,,,
+e04,match,,not needed,,,
+e05,match,,not needed,,,
+e06,match,,not needed,,,
+n01,match,,not needed,,,none
+n02,match,,not needed,,,
+n05,match,,not needed,,,
+n06,match,,not needed,,,
+n12,match,,not needed,,,
+n13,match,,not needed,,,
+n14,match,,not needed,,,
+n15,match,,not needed,,,
+n16,match,,not needed,,,"Both texts carry the same legal meaning, stating that the Sinhala text prevails in the event of an inconsistency between the Sinhala and Tamil texts."
+e02_m1,mismatch,number,passed,රුපියල් දසදහසක්,five thousand rupees,"The Sinhala text refers to substituting the words 'ten thousand rupees', whereas the English text refers to substituting the words 'five thousand rupees'."
+n05_m1,mismatch,number,passed,පනස් දහසකට,five thousand,"The maximum fine specified in the Sinhala text is fifty thousand rupees, whereas the English text specifies five thousand rupees."
+n14_m1,mismatch,number,passed,2015 ජුනි මස 30 වන දින දක්වා,"up to June 1, 2015","The Sinhala text grants a grace period up to June 30, 2015, whereas the English text specifies the deadline as June 1, 2015."
+n12_m1,mismatch,obligation,passed,භාවිත කළ යුතු ය,may use,"The Sinhala text imposes an obligation on manufacturers and importers to use the compact disc ('භාවිත කළ යුතු ය'), whereas the English text makes it discretionary ('may use')."
+e06_m1,mismatch,obligation,passed,බලපැවැත්විය යුතු ය,may prevail,"The Sinhala version states that the Sinhala text mandatory must prevail ('බලපැවැත්විය යුතු ය'), whereas the English version uses the permissive 'may prevail'."
+n06_m1,mismatch,obligation,passed,බලාත්මක විය හැකි ය,shall have effect,"The Sinhala text uses permissive phrasing indicating the section may have effect ('බලාත්මක විය හැකි ය'), whereas the English text uses mandatory language stating it 'shall have effect'."
+e05_m1,mismatch,condition,passed,මේ පනත ක්‍රියාත්මක වීමට පෙරාතුව,,"The Sinhala text specifies that the amendments do not apply to offences committed prior to the coming into operation of the Act, whereas this temporal restriction is absent in the English text."
+n15_m1,mismatch,condition,passed,"මේ පනතේ විධිවිධානවලට අනනුකූල නොවන තාක් දුරට,",,"The Sinhala text includes a condition specifying that the prior regulations continue in operation only to the extent that they are not inconsistent with the provisions of this Act, which is missing from the English text."
+n13_m1,mismatch,term,passed,පින්තූර හෝ චිත්‍ර රේඛන,pictures,"The Sinhala text explicitly includes pictures or drawings/pictograms ('පින්තූර හෝ චිත්‍ර රේඛන'), whereas the English text only specifies 'pictures'."
+n16_m1,mismatch,term,passed,දෙමළ,English,"The Sinhala version refers to an inconsistency between the Sinhala and Tamil texts, whereas the English version refers to an inconsistency between the Sinhala and English texts."

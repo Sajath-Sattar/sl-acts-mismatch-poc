@@ -1,0 +1,8 @@
+{
+  "decision": "mismatch",
+  "category": "term",
+  "sinhala_quote": "දෙමළ",
+  "english_quote": "English",
+  "explanation": "The Sinhala version refers to an inconsistency between the Sinhala and Tamil texts, whereas the English version refers to an inconsistency between the Sinhala and English texts.",
+  "model_version": "gemini-3.8-flash"
+}

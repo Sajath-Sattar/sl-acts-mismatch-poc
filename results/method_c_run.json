@@ -1,0 +1,11 @@
+{
+  "model_requested": "gemini-3.7-flash",
+  "model_versions_reported": [
+    "gemini-3.8-flash",
+    "not recorded (early run)"
+  ],
+  "temperature": 0,
+  "date": "2026-12-20T15:40:58",
+  "pairs": 25,
+  "prompt": "You compare the Sinhala and English versions of the same section of a Sri Lankan Act.\nDecide whether they differ in legal meaning.\n\nCount as a difference only these types:\n- number: a different amount, period, date, percentage or count\n- obligation: duty vs permission changes (for example shall/must vs may; යුතු vs හැකි)\n- condition: a condition, exception or limit is present in one version but missing or different in the other\n- term: a word with a broader, narrower or different meaning (for example a different object or group)\n\nIgnore differences in wording, grammar, word order or style that keep the same legal meaning.\n\nRules:\n- Quote the exact words that differ, copied character for character from each text. If there is no difference, leave the quotes empty.\n- Do not say which version is legally correct. Only describe the difference.\n- Keep the explanation to one or two sentences."
+}

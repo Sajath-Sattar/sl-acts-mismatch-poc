@@ -1,0 +1,8 @@
+{
+  "decision": "mismatch",
+  "category": "condition",
+  "sinhala_quote": "මේ පනත ක්‍රියාත්මක වීමට පෙරාතුව",
+  "english_quote": "",
+  "explanation": "The Sinhala text specifies that the amendments do not apply to offences committed prior to the coming into operation of the Act, whereas this temporal restriction is absent in the English text.",
+  "model_version": "gemini-3.8-flash"
+}

@@ -1,0 +1,8 @@
+{
+  "decision": "mismatch",
+  "category": "condition",
+  "sinhala_quote": "මේ පනතේ විධිවිධානවලට අනනුකූල නොවන තාක් දුරට,",
+  "english_quote": "",
+  "explanation": "The Sinhala text includes a condition specifying that the prior regulations continue in operation only to the extent that they are not inconsistent with the provisions of this Act, which is missing from the English text.",
+  "model_version": "gemini-3.8-flash"
+}
